@@ -1,0 +1,58 @@
+<!doctype html>
+<p>This small demo shows structured markup, CSS transitions & keyframes, and JS demonstrating scope, parameters, return values and animation triggers.</p>
+</section>
+
+
+<!-- Interactive widget: triggers animation via JS -->
+<section id="widget" class="card">
+<h2>Interactive Card</h2>
+<div class="product">
+<img src="https://via.placeholder.com/300x180?text=Product" alt="Placeholder product" />
+<div class="product-body">
+<h3>Product Name</h3>
+<p class="short">Short description. Click the button to reveal details (JS triggers animation).</p>
+<p class="details" aria-hidden="true">Detailed product information appears here. It is revealed with a keyframe animation when the card is toggled open.</p>
+<!-- Button triggers the JS animation handler (see script.js) -->
+<button id="toggleDetails" type="button">Reveal details</button>
+</div>
+</div>
+</section>
+
+
+<!-- Custom form with JS validation (no HTML5-only validation) -->
+<section id="contact">
+<h2>Contact / Sign-up</h2>
+<!-- Form demonstrates custom validation and event handling in script.js -->
+<form id="signupForm" novalidate>
+<label for="name">Name</label>
+<input id="name" name="name" type="text" placeholder="Your name" />
+
+
+<label for="email">Email</label>
+<input id="email" name="email" type="email" placeholder="you@example.com" />
+
+
+<label for="qty">Quantity</label>
+<input id="qty" name="qty" type="number" min="1" max="99" value="1" />
+
+
+<div class="form-actions">
+<button type="submit">Submit</button>
+<button id="resetBtn" type="button">Reset</button>
+</div>
+
+
+<div id="formMessage" role="status" aria-live="polite"></div>
+</form>
+</section>
+</main>
+
+
+<footer>
+<p>Made for class assignment — well-commented code in each file.</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
